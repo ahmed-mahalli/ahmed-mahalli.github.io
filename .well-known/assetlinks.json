@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.reginashoes.qus",
+    "sha256_cert_fingerprints": ["79:D5:8B:C1:89:C0:CF:73:9F:02:85:D9:C2:88:C3:4A:6E:7B:E9:4F:A4:78:8E:C6:8B:19:FB:F9:42:68:7B:4D"]
+  }
+}]
